@@ -3,7 +3,6 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return "Hello from ECS via CodeBuild + ECR! v1"
-
+        return "Hello from ECS via EC2 + ECR! v2"
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=80)
